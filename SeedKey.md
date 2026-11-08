@@ -23,7 +23,7 @@ If the key was correctly calculated from the seed and the secret table then the 
 | VCLM09MH-09.00 | 3BD920848E                | $01 $00                       | Always Allowed                                               |
 | VMMJ08MH-09.00 | 1J5920826L                | $01 $00                       | Always Allowed                                               |
 | VQMJ06LM-09.00 | 6Q0920803D                | $03 $00                       |                                                              |
-| VQMJ07HH-08.40 | ?                         | $09 $00                       | Odometer Corrupt or < 100km or [valid checksum](#eeprom-checksum) |
+| VQMJ07HH-08.40 | 6Y0920843E                | $09 $00                       | Odometer Corrupt or < 100km or [valid checksum](#eeprom-checksum) |
 | VQMJ07LM-08.40 | 6Q0920923Q                | $09 $00                       | Odometer Corrupt or < 100km or [valid checksum](#eeprom-checksum) |
 | VQMJ07LM-09.00 | 6Y0920883M<br />6Q0920804 | $09 $00                       | Odometer Corrupt or < 100km or [valid checksum](#eeprom-checksum) |
 | VQMJ09HH-05.10 | 6QE920827C                | $09 $00                       | Odometer Corrupt or < 100km or [valid checksum](#eeprom-checksum) |
