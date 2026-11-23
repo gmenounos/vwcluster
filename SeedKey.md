@@ -17,7 +17,8 @@ If the key was correctly calculated from the seed and the secret table then the 
 | K5MJ07HH-09.00 | 5J0920840BV               | $0B $00                       | Odometer Corrupt or < 100km                                  |
 | K5MJ07LM-08.10 | 5J0920810C                | $0B $00                       | Odometer Corrupt or < 100km                                  |
 | KB5M07HH-09.00 | 3U0920842B                | $0D $00                       | Odometer Corrupt or < 100km                                  |
-| V599LLA-01.00  | 1J0920800L                | ?                             | ?                                                            |
+| V599LLA-01.00  | 1J0920800L                | N/A                           | N/A                                                          |
+| V798MLA-01.00  | 1J0919951C                | N/A                           | N/A                                                          |
 | VBKX00MH-01.00 | 3B0920925BX               | $01 $00                       | Always Allowed                                               |
 | VCB07LL-09.00  | 1JD920826E                | $01 $00                       | Always Allowed                                               |
 | VCLM09MH-09.00 | 3BD920848E                | $01 $00                       | Always Allowed                                               |
