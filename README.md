@@ -8,9 +8,9 @@ The cluster consists of a main board and a small daughterboard that controls the
 
 Because the microcontroller can only directly address 64KB of memory, a bank switching scheme is used. By loading a byte into the Alternative Banking Register (ABR, address $1F0F), different banks of memory will be mapped into the upper 32K of address space. Bank 0 is always mapped into the lower 32K of address space.
 
-Bank 0 consists of 6KB RAM, 2KB microcontroller registers and 24KB ROM. Banks 1-4 are additional 32KB ROM banks.
+Bank 0 consists of 6KB RAM, 2KB microcontroller registers and 24KB ROM. Banks 1-5 are additional 32KB ROM banks. Some clusters only have 4 banks of  ROM and some (e.g. K5MJ07HH-09.00) have up to 6 banks.
 
-Assuming your KKL cable is attached to serial port COM4, here is how to dump the 5 banks of ROM using the [KW1281Test tool](https://github.com/gmenounos/kw1281test):
+Assuming your KKL cable is attached to serial port COM4, here is how to dump 6 banks of ROM using the [KW1281Test tool](https://github.com/gmenounos/kw1281test):
 
 ```cmd
 .\kw1281test.exe COM4 10400 17 DumpMem 0x02000 0x6000
@@ -18,6 +18,7 @@ Assuming your KKL cable is attached to serial port COM4, here is how to dump the
 .\kw1281test.exe COM4 10400 17 DumpMem 0x28000 0x8000
 .\kw1281test.exe COM4 10400 17 DumpMem 0x38000 0x8000
 .\kw1281test.exe COM4 10400 17 DumpMem 0x48000 0x8000
+.\kw1281test.exe COM4 10400 17 DumpMem 0x58000 0x8000
 ```
 This will create 5 files, which can be concatenated and then used to create a [6502bench SourceGen](https://6502bench.com/) project:
 
