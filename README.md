@@ -10,7 +10,13 @@ Because the microcontroller can only directly address 64KB of memory, a bank swi
 
 Bank 0 consists of 6KB RAM, 2KB microcontroller registers and 24KB ROM. Banks 1-5 are additional 32KB ROM banks. Some clusters only have 4 banks of  ROM and some (e.g. K5MJ07HH-09.00) have up to 6 banks.
 
-Assuming your KKL cable is attached to serial port COM4, here is how to dump 6 banks of ROM using the [KW1281Test tool](https://github.com/gmenounos/kw1281test):
+Assuming your KKL cable is attached to serial port COM4 and you are using Windows, here is how to dump the RAM/registers using the [KW1281Test tool](https://github.com/gmenounos/kw1281test):
+
+```cmd
+.\kw1281test.exe COM4 10400 17 DumpMem 0 0x2000
+```
+
+Here is how to dump 6 banks of ROM:
 
 ```cmd
 .\kw1281test.exe COM4 10400 17 DumpMem 0x02000 0x6000
@@ -20,7 +26,7 @@ Assuming your KKL cable is attached to serial port COM4, here is how to dump 6 b
 .\kw1281test.exe COM4 10400 17 DumpMem 0x48000 0x8000
 .\kw1281test.exe COM4 10400 17 DumpMem 0x58000 0x8000
 ```
-This will create 5 files, which can be concatenated and then used to create a [6502bench SourceGen](https://6502bench.com/) project:
+This will create 6 files, which can be concatenated and then used to create a [6502bench SourceGen](https://6502bench.com/) project:
 
 #### Windows Cmd
 ```cmd
@@ -28,6 +34,7 @@ copy /b cluster_mem_0x002000.bin + cluster_mem_0x018000.bin + cluster_mem_0x0280
 ```
 
 #### Linux/macOS
+
 ```shell
 cat cluster_mem_0x002000.bin cluster_mem_0x018000.bin cluster_mem_0x028000.bin cluster_mem_0x038000.bin cluster_mem_0x048000.bin cluster_mem_0x058000.bin > cluster_rom.bin
 ```
